@@ -1,0 +1,137 @@
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.csproj.AssemblyReference.cache
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.AssemblyInfoInputs.cache
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.AssemblyInfo.cs
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.csproj.CoreCompileInputs.cache
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.MvcApplicationPartsAssemblyInfo.cs
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.MvcApplicationPartsAssemblyInfo.cache
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.sourcelink.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\appsettings.Development.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\appsettings.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.staticwebassets.endpoints.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.exe
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.deps.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.runtimeconfig.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.pdb
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\OpenCvSharp.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\System.Drawing.Common.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\System.Private.Windows.Core.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x64\native\OpenCvSharpExtern.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x64\native\opencv_videoio_ffmpeg4100_64.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x86\native\OpenCvSharpExtern.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x86\native\opencv_videoio_ffmpeg4100.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\scopedcss\bundle\ImageProcessorApi.styles.css
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.build.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.development.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.ImageProcessorApi.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.ImageProcessorApi.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.build.ImageProcessorApi.props
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.ImageProcessorApi.props
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.ImageProcessorApi.props
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.pack.json
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImagePro.AC609A8F.Up2Date
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\refint\ImageProcessorApi.dll
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.pdb
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.genruntimeconfig.cache
+E:\Project\.Net Core\opencv_.Net Core\Project\ImageProcessorApi\obj\Debug\net9.0\ref\ImageProcessorApi.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\appsettings.Development.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\appsettings.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.staticwebassets.endpoints.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.exe
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.deps.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.runtimeconfig.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.pdb
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\OpenCvSharp.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\System.Private.Windows.Core.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x64\native\OpenCvSharpExtern.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x64\native\opencv_videoio_ffmpeg4100_64.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x86\native\OpenCvSharpExtern.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x86\native\opencv_videoio_ffmpeg4100.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.csproj.AssemblyReference.cache
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.AssemblyInfoInputs.cache
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.AssemblyInfo.cs
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.csproj.CoreCompileInputs.cache
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.MvcApplicationPartsAssemblyInfo.cs
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.MvcApplicationPartsAssemblyInfo.cache
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.sourcelink.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\scopedcss\bundle\ImageProcessorApi.styles.css
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.build.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.development.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.ImageProcessorApi.Microsoft.AspNetCore.StaticWebAssets.props
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.ImageProcessorApi.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.build.ImageProcessorApi.props
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.ImageProcessorApi.props
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.ImageProcessorApi.props
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.pack.json
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImagePro.AC609A8F.Up2Date
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\refint\ImageProcessorApi.dll
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.pdb
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.genruntimeconfig.cache
+D:\work\.NET\New folder\ImageProcessing\ImageProcessorApi\obj\Debug\net9.0\ref\ImageProcessorApi.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\appsettings.Development.json
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\appsettings.json
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.staticwebassets.endpoints.json
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.exe
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.deps.json
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.runtimeconfig.json
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\ImageProcessorApi.pdb
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\OpenCvSharp.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\System.Private.Windows.Core.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x64\native\OpenCvSharpExtern.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x64\native\opencv_videoio_ffmpeg4100_64.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x86\native\OpenCvSharpExtern.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\bin\Debug\net9.0\runtimes\win-x86\native\opencv_videoio_ffmpeg4100.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.csproj.AssemblyReference.cache
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.AssemblyInfoInputs.cache
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.AssemblyInfo.cs
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.csproj.CoreCompileInputs.cache
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.MvcApplicationPartsAssemblyInfo.cs
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.MvcApplicationPartsAssemblyInfo.cache
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\scopedcss\bundle\ImageProcessorApi.styles.css
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.build.json
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.development.json
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.ImageProcessorApi.Microsoft.AspNetCore.StaticWebAssets.props
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.ImageProcessorApi.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.build.ImageProcessorApi.props
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.ImageProcessorApi.props
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.ImageProcessorApi.props
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\staticwebassets.pack.json
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImagePro.AC609A8F.Up2Date
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\refint\ImageProcessorApi.dll
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.pdb
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ImageProcessorApi.genruntimeconfig.cache
+D:\work\.NET\baslercamera-main\baslercamera-main\ImageProcessorApi\obj\Debug\net9.0\ref\ImageProcessorApi.dll

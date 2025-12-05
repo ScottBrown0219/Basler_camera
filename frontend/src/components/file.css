@@ -1,0 +1,10 @@
+.upload-status {
+  color: green;
+  display: flex;
+}
+
+.upload-up {
+    background-color: rgb(40, 150, 247);
+    background: rgb(48, 133, 243);
+    color: #374dcadc;
+}

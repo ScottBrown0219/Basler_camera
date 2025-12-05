@@ -1,0 +1,20 @@
+.App {
+  text-align: center;
+  padding: 2px;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+img {
+  max-width: 500px; /* Adjust as needed */
+  height: auto;
+  border: 1px solid #ccc;
+  margin-top: 20px;
+}
+.show {
+  display: flex;
+  justify-content: space-around;
+}

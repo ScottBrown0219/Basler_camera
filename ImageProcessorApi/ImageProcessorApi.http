@@ -1,0 +1,6 @@
+@ImageProcessorApi_HostAddress = http://localhost:5093
+
+GET {{ImageProcessorApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
